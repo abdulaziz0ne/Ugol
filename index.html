@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.className = 'js';</script>
+
+    <title>ugol — Сайты и Telegram-боты под ключ</title>
+    <meta name="description" content="Разрабатываем сайты и Telegram-боты под ключ: от $300, срок от 3 дней. Разовая оплата, без подписок, помощь с доменом .uz и хостингом.">
+    <meta name="theme-color" content="#050507">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="ugol">
+    <meta property="og:title" content="ugol — Сайты и Telegram-боты под ключ">
+    <meta property="og:description" content="Сайты и Telegram-боты, которые приводят клиентов. От $300, срок от 3 дней, без подписок.">
+    <meta property="og:image" content="og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ugol — Сайты и Telegram-боты под ключ">
+    <meta name="twitter:description" content="Сайты и Telegram-боты, которые приводят клиентов. От $300, срок от 3 дней, без подписок.">
+    <meta name="twitter:image" content="og-image.png">
+
+    <!-- Иконки -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <!-- Структурированные данные для поисковиков -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "ugol",
+      "description": "Разработка сайтов и Telegram-ботов под ключ.",
+      "makesOffer": [
+        { "@type": "Offer", "name": "Telegram-бот", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 300, "priceCurrency": "USD" } },
+        { "@type": "Offer", "name": "Сайт", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 300, "priceCurrency": "USD" } },
+        { "@type": "Offer", "name": "Сайт + Telegram-бот", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 550, "priceCurrency": "USD" } }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <!-- HEADER -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#top" class="logo" aria-label="ugol — на главную">ugol</a>
+
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Основная навигация">
+                <a class="nav-link" href="#demos">Демо</a>
+                <a class="nav-link" href="#services">Услуги</a>
+                <a class="nav-link" href="#process">Процесс</a>
+                <a class="nav-link" href="#faq">FAQ</a>
+                <a class="nav-cta" href="https://t.me/abdulaziz_0ne" target="_blank" rel="noopener noreferrer">Обсудить проект</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero container" id="top">
+            <h1 class="reveal">Сайты и Telegram-боты которые <span class="grad">приводят клиентов</span></h1>
+            <p class="hero-lead reveal delay-1">Digital-инструменты которые работают на вас 24/7</p>
+            <a class="scroll-down" id="scrollDown" href="#demos" aria-label="Прокрутить вниз">
+                <span class="sd-in">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+                </span>
+            </a>
+        </section>
+
+        <!-- ВИТРИНА / ДЕМО -->
+        <section id="demos" class="demos container section-spacing" aria-labelledby="demos-title">
+            <h2 class="section-title reveal" id="demos-title">Демонстрация</h2>
+
+            <div class="demos-grid">
+                <!-- Telegram Mockup -->
+                <div class="mockup-window reveal" id="tgMockup" role="img" aria-label="Пример: диалог клиента с Telegram-ботом, который принимает заявку на сайт">
+                    <div class="tg-header">
+                        <div class="tg-avatar">U</div>
+                        <div class="tg-title">
+                            <div class="tg-name">ugol_bot</div>
+                            <div class="tg-status">бот</div>
+                        </div>
+                    </div>
+                    <div class="tg-chat" id="tgChat">
+                        <!-- Сообщения добавляются через JS -->
+                    </div>
+                </div>
+
+                <!-- Website Mockup -->
+                <div class="mockup-window reveal delay-1" id="siteMockup" role="img" aria-label="Пример: так загружается и выглядит современный сайт для бизнеса">
+                    <div class="browser-bar">
+                        <div class="browser-dots" aria-hidden="true">
+                            <span style="background:#ff5f56"></span>
+                            <span style="background:#ffbd2e"></span>
+                            <span style="background:#27c93f"></span>
+                        </div>
+                        <div class="browser-url">
+                            <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                            vash-biznes.uz
+                        </div>
+                    </div>
+                    <div class="browser-content">
+                        <!-- Состояние загрузки -->
+                        <div class="site-loader" id="siteLoader">
+                            <div class="skeleton sk-title"></div>
+                            <div class="skeleton sk-text"></div>
+                            <div class="skeleton sk-text" style="width:50%"></div>
+                            <div class="sk-card-row">
+                                <div class="sk-card"></div>
+                                <div class="sk-card"></div>
+                                <div class="sk-card"></div>
+                            </div>
+                        </div>
+                        <!-- Загруженное состояние -->
+                        <div class="site-loaded" id="siteLoaded">
+                            <div class="fake-site-header">
+                                <span>Digital Agency</span>
+                                <span class="fake-nav"><i></i><i></i><i></i></span>
+                            </div>
+                            <div class="fake-site-hero">
+                                <h3>Приводим клиентов</h3>
+                                <p>Современные сайты для вашего бизнеса</p>
+                                <div class="fake-btn">
+                                    Оставить заявку
+                                    <svg class="fake-cursor" viewBox="0 0 24 24" width="22" height="22"><path d="M5 3l14 8-6 1.8L10 19 5 3z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                                </div>
+                            </div>
+                            <div class="fake-cards">
+                                <i></i><i></i><i></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- УСЛУГИ -->
+        <section id="services" class="services container section-spacing" aria-labelledby="services-title">
+            <h2 class="section-title reveal" id="services-title">Услуги</h2>
+            <div class="pricing-grid">
+                <article class="card reveal">
+                    <div class="card-head">
+                        <div class="card-title">
+                            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+                            <h3>Telegram-бот</h3>
+                        </div>
+                        <div class="price"><small>от</small> $330</div>
+                    </div>
+                    <div class="time">Срок: 5-7 дней</div>
+                    <ul>
+                        <li>Разработка логики под ваши задачи</li>
+                        <li>Удобное меню и навигация</li>
+                        <li>Админ-панель для управления</li>
+                    </ul>
+                </article>
+
+                <article class="card reveal delay-1">
+                    <div class="card-head">
+                        <div class="card-title">
+                            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 9h18M9 21V9"/></svg>
+                            <h3>Сайт</h3>
+                        </div>
+                        <div class="price"><small>от</small> $330</div>
+                    </div>
+                    <div class="time">Срок: 5-7 дней</div>
+                    <ul>
+                        <li>Landing page или корпоративный сайт</li>
+                        <li>Адаптивный дизайн (Mobile-first)</li>
+                        <li>Базовая SEO-оптимизация</li>
+                        <li>Подключение форм заявок</li>
+                    </ul>
+                </article>
+
+                <article class="card popular reveal delay-2">
+                    <div class="card-head">
+                        <div class="card-title">
+                            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+                            <h3>Комбо</h3>
+                        </div>
+                        <div class="price"><small>от</small> $580</div>
+                    </div>
+                    <div class="time">Срок: 7-10 дней</div>
+                    <ul>
+                        <li>Сайт + Telegram-бот</li>
+                        <li>Синхронизация заявок с ботом</li>
+                        <li>Единый визуальный стиль</li>
+                        <li>Максимальная автоматизация</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- КАК МЫ РАБОТАЕМ -->
+        <section id="process" class="process container section-spacing" aria-labelledby="process-title">
+            <h2 class="section-title reveal" id="process-title">Как мы работаем</h2>
+            <ol class="steps draw-line">
+                <li class="step reveal">
+                    <div class="step-num" aria-hidden="true">1</div>
+                    <div class="step-text">
+                        <h3>Бриф</h3>
+                        <p>Согласование целей, задач и пожеланий.</p>
+                    </div>
+                </li>
+                <li class="step reveal delay-1">
+                    <div class="step-num" aria-hidden="true">2</div>
+                    <div class="step-text">
+                        <h3>Прототип и дизайн</h3>
+                        <p>Создание структуры и визуала (1-2 дня).</p>
+                    </div>
+                </li>
+                <li class="step reveal delay-2">
+                    <div class="step-num" aria-hidden="true">3</div>
+                    <div class="step-text">
+                        <h3>Разработка</h3>
+                        <p>Написание кода и тестирование (3-5 дня).</p>
+                    </div>
+                </li>
+                <li class="step reveal delay-3">
+                    <div class="step-num" aria-hidden="true">4</div>
+                    <div class="step-text">
+                        <h3>Запуск</h3>
+                        <p>Передача прав и помощь с размещением.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq container section-spacing" aria-labelledby="faq-title">
+            <h2 class="section-title reveal" id="faq-title">Часто задаваемые вопросы</h2>
+
+            <div class="faq-list">
+
+                <div class="faq-item reveal">
+                    <h3 class="faq-heading">
+                        <button class="faq-question" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                            <span>Нужно ли платить за поддержку каждый месяц?</span>
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                        <div class="faq-answer-inner">
+                            <p>Так как мы работаем по модели разовой продажи. После сдачи проекта и передачи всех прав вы больше ничего нам не платите. Мы можем помочь подключить проект к серверу и да ть инструкции по управлению. Вам остаётся платить за сервер/базу данных.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <h3 class="faq-heading">
+                        <button class="faq-question" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                            <span>Как устроена оплата и есть ли гарантии?</span>
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                        <div class="faq-answer-inner">
+                            <p>Работаем по предоплате 50/50: первая часть фиксирует старт и сроки, вторая оплачивается после проверки готового проекта на тестовом домене или сервере перед публикацией. Домен, хостинг и бот-аккаунты оформляются на ваше имя чтобы доступы и проект оставались у вас.</p>
+                        </div>
+                    </div>
+                </div>                
+
+                <div class="faq-item reveal">
+                    <h3 class="faq-heading">
+                        <button class="faq-question" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                            <span>Поможете ли купить домен и хостинг?</span>
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                        <div class="faq-answer-inner">
+                            <p>Да, конечно. Мы поможем зарегистрировать домен, выберем подходящий хостинг и настроим всё «под ключ». Если нужно, объясним как это работает, чтобы в будущем вы могли управлять им самостоятельно.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <h3 class="faq-heading">
+                        <button class="faq-question" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                            <span>Что если не понравится дизайн?</span>
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                        <div class="faq-answer-inner">
+                            <p>Мы не запускаем разработку без утвержденного дизайна. Но если после готовности проекта вам захочется что-то изменить, мы предоставляем 1 круг бесплатных правок (в рамках изначального ТЗ). Мы нацелены на результат, который вам понравится.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal">
+                    <h3 class="faq-heading">
+                        <button class="faq-question" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                            <span>Что нужно от меня для старта и сколько времени это займет?</span>
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                        <div class="faq-answer-inner">
+                            <p>Достаточно короткого брифа на 15–20 минут, ссылки на соцсети или текущий сайт, прайса и базовых материалов (логотип, фото, описания услуг). Если чего-то не хватает - подскажем что подготовить, или соберем черновой вариант сами чтобы не затягивать запуск.</p>
+                        </div>
+                    </div>
+                </div>                
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo">ugol</span>
+                <p>Сайты и Telegram-боты под ключ.</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://t.me/abdulaziz_0ne" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/ugol.uz?evlk=cjl2YjdoMm1hdG5n" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>© 2026 ugol. Все права защищены.</span>
+        </div>
+    </footer>
+
+    <!-- ФИКСИРОВАННАЯ КНОПКА -->
+    <div class="cta-fixed" id="ctaFixed">
+        <a href="https://t.me/abdulaziz_0ne" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Обсудить проект</a>
+    </div>
+
+</body>
+</html>
